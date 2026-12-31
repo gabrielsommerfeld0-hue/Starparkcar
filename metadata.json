@@ -1,0 +1,6 @@
+{
+  "name": "STAR PARK DRIVE EXPERIENCE",
+  "description": "Experiência interativa de direção 3D em terceira pessoa até o estabelecimento Star Park.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
